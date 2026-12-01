@@ -1,4 +1,5 @@
 # StyleSlide
+[![CI](https://github.com/chrisleipoldnh-prog/styleslide/actions/workflows/ci.yml/badge.svg)](https://github.com/chrisleipoldnh-prog/styleslide/actions/workflows/ci.yml)
 
 **An interactive control layer for language model generation.**
 

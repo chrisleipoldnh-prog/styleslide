@@ -9,8 +9,10 @@ class StyleProfile:
 
     def __post_init__(self):
         for name, value in vars(self).items():
-            if not isinstance(value, int) or not 0 <= value <= 100:
-                raise ValueError(f"{name} must be an integer from 0 to 100")
+            if type(value) is not int or not 0 <= value <= 100:
+                raise ValueError(
+                    f"{name} must be an integer from 0 to 100"
+                )
 
 
 STYLE_DIMENSIONS = {
@@ -22,11 +24,20 @@ STYLE_DIMENSIONS = {
         "Use highly formal, academic language.",
     ],
     "verbosity": [
-        "Limit the response to essential information.",
-        "Keep the response brief.",
-        "Provide a moderately detailed response.",
-        "Provide a thorough explanation.",
-        "Provide a comprehensive explanation with relevant details.",
+        "Answer in at most two sentences and "
+        "approximately 40 words or fewer.",
+
+        "Answer in one short paragraph of "
+        "approximately 60-100 words.",
+
+        "Provide a moderately detailed response "
+        "of approximately 120-180 words.",
+
+        "Provide a thorough explanation "
+        "of approximately 200-300 words.",
+
+        "Provide a comprehensive explanation "
+        "of approximately 300-450 words.",
     ],
     "technical_depth": [
         "Explain intuitively without jargon.",

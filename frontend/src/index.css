@@ -1,17 +1,23 @@
-* {
-  box-sizing: border-box;
-}
-
-body {
-  margin: 0;
-  background: #f7f7f8;
-  color: #202124;
-  font-family: system-ui, sans-serif;
+:root {
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #e4e7eb;
+  background: #131619;
+  color-scheme: dark;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
+  --canvas: #131619;
+  --surface: #1b1f23;
+  --border: #343a42;
+  --muted: #a1aab5;
+  --accent: #2dd4bf;
+  --mono: "Cascadia Code", Consolas, monospace;
 }
-
-button,
-textarea,
-input {
-  font: inherit;
-}
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; }
+button, input, textarea { font: inherit; }
+button { cursor: pointer; }
+button:disabled { cursor: not-allowed; opacity: .55; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+::selection { background: #2dd4bf40; color: #fff; }
+a { color: var(--accent); overflow-wrap: anywhere; }
